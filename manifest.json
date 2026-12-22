@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Fine-Print Guard",
+  "version": "0.1.0",
+  "description": "Finds auto-renewals, hidden fees, and hard-to-cancel terms on the page you are viewing.",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_popup": "popup.html", "default_title": "Check this page" }
+}

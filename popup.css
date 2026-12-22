@@ -1,0 +1,7 @@
+body { width: 340px; margin: 0; padding: 16px; font: 14px/1.45 system-ui, sans-serif; color: #1c2430; background: #fff; }
+h1 { margin: 0 0 8px; font-size: 18px; color: #1f3a5f; }
+#status { margin: 0 0 12px; font-weight: 600; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { margin-bottom: 8px; padding: 10px; background: #fff6e5; border-radius: 6px; overflow-wrap: anywhere; }
+li strong { display: block; color: #8a4b00; }
+.note { margin: 12px 0 0; font-size: 12px; color: #55606e; }
